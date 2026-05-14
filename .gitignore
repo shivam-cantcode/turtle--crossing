@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+
+# IDE files
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
